@@ -1,0 +1,11 @@
+# Temporary files
+~$*
+*.tmp
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
