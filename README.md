@@ -1,111 +1,106 @@
-📊 Beverage Sales Performance Dashboard (Power BI)
-📌 Project Overview
+# 📊 Beverage Sales Performance Dashboard (Power BI)
 
-This project presents an interactive Power BI dashboard that analyzes sales performance for a beverage brand shop.
-The dashboard provides insights into revenue, cost, profit, units sold, and monthly trends across different beverage brands and regions.
+## 📌 Project Overview
 
-🎯 Objectives
+This project presents an interactive Power BI dashboard that analyzes sales performance for a beverage brand shop. The dashboard provides insights into revenue, cost, profit, units sold, and monthly trends across different beverage brands and regions.
 
-Analyze total revenue, total cost, and profit percentage
+## 🎯 Objectives
 
-Compare performance across beverage brands
+- Analyze total revenue, total cost, and profit percentage
+- Compare performance across beverage brands
+- Track monthly revenue trends
+- Identify top-performing and low-performing brands
+- Enable data-driven decision making
 
-Track monthly revenue trends
+## 📂 Dataset Information
 
-Identify top-performing and low-performing brands
+The dashboard is built from beverage sales data with fields such as:
 
-Enable data-driven decision making
+- Order ID
+- Date
+- Region
+- Beverage Brand
+- Category
+- Sales Quantity
+- Price per Unit
+- Total Revenue
+- Total Cost
+- Profit
 
-📂 Dataset Information
+> Note: The source dataset is not included in this repository; the data is embedded in the `.pbix` file below.
 
-Domain: Retail / Beverage Sales
+## 📈 Key Performance Indicators (KPIs)
 
-Data Includes:
+- Total Revenue: 8.20M
+- Total Cost: 4.52M
+- Profit %: 81.47%
+- Total Quantity Sold: 3.21M
+- Average Price: 2.57
+- Number of Brands: 16
+- Number of Categories: 3
 
-Beverage Brand
+## 📊 Visualizations Used
 
-Division
+- KPI Cards – Revenue, Cost, Profit %, Quantity
+- Bar Chart – Revenue by Beverage Brand
+- Column Chart – Monthly Revenue Trend
+- Donut Chart – Quantity Sold by Category
+- Table – Brand-wise Performance Summary
 
-District
+## 🎛️ Filters & Interactivity
 
-Units Sold
+- Region Filter
+- Beverage Brand Filter
+- Category Filter
+- Month Filter
+- Interactive slicers for dynamic analysis
 
-Revenue
+## 🧮 DAX Measures Created
 
-Total Cost
+- Total Revenue = SUM(Sales[Total Revenue])
+- Total Cost = SUM(Sales[Total Cost])
+- Total Profit = [Total Revenue] - [Total Cost]
+- Profit % = DIVIDE([Total Profit], [Total Revenue])
+- Total Quantity = SUM(Sales[Sales Quantity])
+- Average Price = AVERAGE(Sales[Price per Unit])
 
-Profit Percentage
+## 💡 Key Insights
 
-Monthly Sales Data
+- Certain beverage brands contribute the highest share of total revenue
+- Monthly revenue shows seasonal trends and fluctuations
+- Profit percentage remains strong across most brands
+- Category-wise analysis highlights best-selling beverage types
 
-📈 Key Metrics (KPIs)
+## 🛠️ Tools & Technologies
 
-Total Revenue: 8.20M
+- Microsoft Power BI Desktop
+- DAX (Data Analysis Expressions)
+- Data Modeling & Visualization
 
-Total Cost: 5.87M
+## 📁 Project Structure
 
-Profit Percentage: 28.38%
+All files are in the root of this repository:
 
-Average Price Per Unit: 0.48
+```text
+powerbi-sales-dashboard/
+├── sales_dashbord_2.pbix
+├── Screenshot (250).png
+└── README.md
+```
 
-📊 Dashboard Features
-🔹 Visualizations Included
+## 🚀 How to Use
 
-Revenue & Cost by Beverage Brand (Clustered Column Chart)
+1. Download `sales_dashbord_2.pbix` from this repository
+2. Open it in Power BI Desktop
+3. Use the slicers (region, brand, category, month) to explore the dashboard
 
-Units Sold by Brand (Donut Chart)
+## 👤 Author
 
-Monthly Revenue Trend (Line Chart)
+- Name: Sanjid Alvi
+- Role: Aspiring Data Analyst
+- GitHub: https://github.com/sanjidalvi11
+- LinkedIn: https://www.linkedin.com/in/sanjid-alvi-3a6b9b3a9
 
-Top 5 Brands Performance Table
+## ⭐ Acknowledgements
 
-Interactive Slicers
-
-Beverage Brand
-
-Division
-
-District
-
-🏆 Insights Generated
-
-Coca-Cola generates the highest revenue among all brands
-
-Dasani Water shows the highest profit percentage
-
-Revenue peaks during mid-year months
-
-Some brands have high sales volume but lower profit margins
-
-🛠 Tools & Technologies
-
-Power BI Desktop
-
-Power Query (Data Cleaning & Transformation)
-
-DAX (Measures & KPIs)
-
-Microsoft Excel / CSV (Data Source)
-
-📁 Project Structure
-📦 Beverage-Sales-Dashboard
- ┣ 📊 PowerBI_Dashboard.pbix
- ┣ 📄 README.md
- ┗ 📂 Dataset
-    ┗ beverage_sales_data.csv
-
-🚀 How to Use
-
-Download the .pbix file
-
-Open using Power BI Desktop
-
-Refresh data if required
-
-Use slicers to explore insights interactively
-
-👤 Author
-
-Sanjid Alvi
-📧 Aspiring Data Analyst
-🛠 Skills: Power BI | SQL | Excel | Data Modeling | DAX
+This project was created for learning and portfolio purposes to demonstrate Power BI dashboard development and data analysis skills.
