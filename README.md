@@ -4,6 +4,8 @@
 
 This project presents an interactive Power BI dashboard that analyzes sales performance for a beverage brand shop. The dashboard provides insights into revenue, cost, profit, units sold, and monthly trends across different beverage brands and regions.
 
+![Beverage Sales Performance Dashboard](sales-dashboard.png)
+
 ## 🎯 Objectives
 
 - Analyze total revenue, total cost, and profit percentage
@@ -83,14 +85,15 @@ All files are in the root of this repository:
 
 ```text
 powerbi-sales-dashboard/
-├── sales_dashbord_2.pbix
-├── Screenshot (250).png
+├── sales_dashboard_2.pbix
+├── sales-dashboard.png
+├── .gitignore
 └── README.md
 ```
 
 ## 🚀 How to Use
 
-1. Download `sales_dashbord_2.pbix` from this repository
+1. Download `sales_dashboard_2.pbix` from this repository
 2. Open it in Power BI Desktop
 3. Use the slicers (region, brand, category, month) to explore the dashboard
 
